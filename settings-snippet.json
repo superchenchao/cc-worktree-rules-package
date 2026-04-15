@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "WorktreeCreate": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"C:/Users/Administrator/.claude/hooks/worktree_create.py\"",
+            "timeout": 120,
+            "statusMessage": "Creating hook-based worktree"
+          }
+        ]
+      }
+    ],
+    "WorktreeRemove": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"C:/Users/Administrator/.claude/hooks/worktree_remove.py\"",
+            "timeout": 120,
+            "statusMessage": "Removing hook-based worktree"
+          }
+        ]
+      }
+    ]
+  }
+}
